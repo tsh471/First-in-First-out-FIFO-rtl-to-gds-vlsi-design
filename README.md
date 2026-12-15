@@ -218,5 +218,5 @@ Since reset is asynchronous, it doesn't need to meet a specific 10ns clock deadl
 set_false_path -from [get_ports rst_n]
 
 ## Author 
-Tanisha Singh
+Project Contributors
 B.tech Electronics and Communication Engineering
